@@ -1,0 +1,22 @@
+<p-card header="Propriétaires">
+    <p-table [value]="proprietaires" [tableStyle]="{ 'min-width': '50rem' }">
+        <ng-template #header>
+            <tr>
+                <th>Nom</th>
+                <th>Prénom</th>
+                <th>Email</th>
+                <th>Téléphone</th>
+                <th>Ville</th>
+            </tr>
+        </ng-template>
+        <ng-template #body let-proprietaire>
+            <tr>
+                <td>{{ proprietaire.nom }}</td>
+                <td>{{ proprietaire.prenom }}</td>
+                <td>{{ proprietaire.email }}</td>
+                <td>{{ proprietaire.telephone }}</td>
+                <td>{{ proprietaire.ville }}</td>
+            </tr>
+        </ng-template>
+    </p-table>
+</p-card>

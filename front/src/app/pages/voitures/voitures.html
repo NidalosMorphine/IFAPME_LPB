@@ -1,0 +1,26 @@
+<p-card header="Voitures">
+    <p-table [value]="voitures" [tableStyle]="{ 'min-width': '50rem' }">
+        <ng-template #header>
+            <tr>
+                <th>Marque</th>
+                <th>Modèle</th>
+                <th>Plaque</th>
+                <th>Couleur</th>
+                <th>Kilométrage</th>
+                <th>Prix (€)</th>
+                <th>Propriétaire</th>
+            </tr>
+        </ng-template>
+        <ng-template #body let-voiture>
+            <tr>
+                <td>{{ voiture.modele?.marque?.nom }}</td>
+                <td>{{ voiture.modele?.nom }}</td>
+                <td>{{ voiture.plaque }}</td>
+                <td>{{ voiture.couleur }}</td>
+                <td>{{ voiture.kilometrage }}</td>
+                <td>{{ voiture.prix }}</td>
+                <td>{{ voiture.proprietaire?.nom }}</td>
+            </tr>
+        </ng-template>
+    </p-table>
+</p-card>

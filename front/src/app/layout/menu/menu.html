@@ -1,0 +1,24 @@
+<p-drawer [(visible)]="visible" position="left" styleClass="app-drawer">
+  <ng-template #header>
+    <div class="drawer-header">
+      <img src="logo.svg" alt="Logo" class="logo" />
+      <span>Menu</span>
+    </div>
+  </ng-template>
+
+  <nav>
+    <ul class="menu">
+      @for (item of items; track item.route) {
+        <li>
+          <a [routerLink]="item.route"
+             routerLinkActive="active"
+             [routerLinkActiveOptions]="{ exact: true }"
+             (click)="visible.set(false)">
+            <i [class]="item.icon"></i>
+            <span>{{ item.label }}</span>
+          </a>
+        </li>
+      }
+    </ul>
+  </nav>
+</p-drawer>

@@ -1,0 +1,22 @@
+<header class="topbar">
+  <p-button
+    icon="pi pi-bars"
+    [text]="true"
+    [rounded]="true"
+    severity="secondary"
+    ariaLabel="Ouvrir le menu"
+    (onClick)="menuToggle.emit()" />
+
+  <a routerLink="/" class="brand">
+    <img src="logo.svg" alt="Logo" class="logo" />
+    <span class="title">Concessionnaire</span>
+  </a>
+
+  <span class="spacer"></span>
+
+  @switch (backOk()) {
+    @case (true)  { <p-tag severity="success" icon="pi pi-check-circle" value="Back connecté" /> }
+    @case (false) { <p-tag severity="danger"  icon="pi pi-times-circle" value="Back hors ligne" /> }
+    @default      { <p-tag severity="secondary" icon="pi pi-spin pi-spinner" value="Connexion…" /> }
+  }
+</header>

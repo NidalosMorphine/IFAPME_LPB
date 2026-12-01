@@ -1,0 +1,22 @@
+<p-card header="Modèles">
+    <p-table [value]="modeles" [tableStyle]="{ 'min-width': '50rem' }">
+        <ng-template #header>
+            <tr>
+                <th>Marque</th>
+                <th>Nom</th>
+                <th>Catégorie</th>
+                <th>Carburant</th>
+                <th>Puissance (ch)</th>
+            </tr>
+        </ng-template>
+        <ng-template #body let-modele>
+            <tr>
+                <td>{{ modele.marque?.nom }}</td>
+                <td>{{ modele.nom }}</td>
+                <td>{{ modele.categorie?.nom }}</td>
+                <td>{{ modele.carburant }}</td>
+                <td>{{ modele.puissance }}</td>
+            </tr>
+        </ng-template>
+    </p-table>
+</p-card>
