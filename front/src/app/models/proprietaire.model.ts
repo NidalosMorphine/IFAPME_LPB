@@ -7,4 +7,5 @@ export interface Proprietaire extends IdentifiedModel {
   email: string;
   telephone: string;
   ville: string;
+  fullName: string;
 }

@@ -13,6 +13,7 @@ import java.util.List;
 public class VoitureController {
     private final VoitureService service;
 
+
     @PostMapping("/new")
     public Voiture save(@RequestBody Voiture voiture){
         return service.save(voiture);

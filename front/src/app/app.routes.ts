@@ -5,7 +5,7 @@ import { Marques } from './pages/marques/marques';
 import { Categories } from './pages/categories/categories';
 import { Modeles } from './pages/modeles/modeles';
 import { Proprietaires } from './pages/proprietaires/proprietaires';
-import { Voitures } from './pages/voitures/voitures';
+import Voitures from './pages/voitures/voitures';
 import { Entretiens } from './pages/entretiens/entretiens';
 
 export const routes: Routes = [

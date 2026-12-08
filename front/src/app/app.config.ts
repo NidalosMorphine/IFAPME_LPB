@@ -15,7 +15,7 @@ export const appConfig: ApplicationConfig = {
     providePrimeNG({
       theme: {
         preset: Aura,
-        options: { darkModeSelector: '.app-dark' } // ajouter la classe "app-dark" sur <html> pour le mode sombre
+        options: { darkModeSelector: '.app-dark' }
       }
     })
   ]
